@@ -15,12 +15,12 @@ I build AI infrastructure, backend systems, and full stack apps with a focus on 
 ## Currently building
 
 - **[OpenPub](https://openpub.princslabs.workers.dev)** — Self-hosted write-once-publish-everywhere engine on Cloudflare. MCP server + REST API ships one markdown post to 8 platforms.
-- **[Shiba](https://tryshiba.dev/)** — Self-hosted AI software engineer on Cloudflare. Assign tasks, get pull requests.
+
 
 ## Open source
 
 - **[testgen](https://github.com/opentoolsorg/testgen)** — One test engine for people, CLI, and coding agents.
-- **[awesome-solo-founder-oss](https://github.com/opentoolsorg/awesome-solo-founder-oss)** — Curated OSS stack for solo founders.
+- **[awesome-solo-founder-oss](https://github.com/princepal9120/awesome-solo-founder-oss)** — Curated OSS stack for solo founders.
 - **[voicedesk](https://github.com/opentoolsorg/voicedesk)** — Open-source white-label AI voice agent platform.
 - **[MacPulse](https://github.com/opentoolsorg/MacPulse)** — Native macOS system utility. MIT.
 - **[iconscan](https://iconscan.princepal.dev/)** — Deterministic icon audits for React/Next.js/TS apps.
